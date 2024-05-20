@@ -33,7 +33,7 @@ and
 - Watch your first successful build
 - Rectify if any problem occurs in your maven.yml
 
-## Step 2: Configure Runner for CD
+ Step 2: Configure Runner for CD
 
 ---
 
