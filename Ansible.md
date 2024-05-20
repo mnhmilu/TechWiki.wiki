@@ -41,7 +41,7 @@
 
 `ansible-inventory --list -y`
 
-### set ssh in controller 
+### set ssh in controller and remote worker
 
 `ssh-keygen -t rsa -b 4096 -C "your_email@example.com"`
 
