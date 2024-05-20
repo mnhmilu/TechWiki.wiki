@@ -1,5 +1,5 @@
 # Simple CI-CD for your pet projects using Github Action and Runner for EC2 Tomcat 
-
+<details>
 This approach will deploy a spring boot MVC application to Tomcat in EC2 location. We will use two built-in mechanisms of Github 
 
 1) Action: For CI Part (Build Test etc)
@@ -90,5 +90,5 @@ For Step 2
 
 ```
 
-
+</details>
 
