@@ -1,17 +1,22 @@
 ## Install via apt 
 
- sudo apt update
- sudo apt install software-properties-common
- sudo add-apt-repository --yes --update ppa:ansible/ansible
- sudo apt install ansible
+` sudo apt update`
+
+ `sudo apt install software-properties-common`
+
+ `sudo add-apt-repository --yes --update ppa:ansible/ansible`
+
+ `sudo apt install ansible`
 
 ## Install via pip (alternative way)
 
-sudo apt-get install python3-pip
+`sudo apt-get install python3-pip`
 
-sudo pip3 install ansible
 
-ansible --version
+`sudo pip3 install ansible`
+
+
+`ansible --version`
 
 ## Getting started with simple Ping!
 
@@ -19,9 +24,10 @@ ansible --version
 
 ### Create inventory
 
-sudo mkdir /etc/ansible
+`sudo mkdir /etc/ansible`
 
-sudo nano /etc/ansible/hosts
+
+`sudo nano /etc/ansible/hosts`
 
 ```
 [appServers]
@@ -30,17 +36,19 @@ sudo nano /etc/ansible/hosts
 
 ```
 
-ansible-inventory --list -y
+`ansible-inventory --list -y`
 
 ### set ssh in controller 
 
-ssh-keygen -t rsa -b 4096 -C "your_email@example.com"
+`ssh-keygen -t rsa -b 4096 -C "your_email@example.com"`
+
 
 > Leave all empty and press enter
 
-ssh-copy-id ubuntu@192.168.0.114
+`ssh-copy-id ubuntu@192.168.0.114`
 
-ansible all -m ping -u ubuntu
+
+`ansible all -m ping -u ubuntu`
 
 ```
 ubuntu@worker01:~$ ansible all -m ping -u ubuntu
