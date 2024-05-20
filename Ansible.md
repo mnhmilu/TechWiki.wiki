@@ -32,7 +32,10 @@
 ```
 [appServers]
 
-192.168.0.114
+192.168.0.114 ansible_user=ubuntu
+192.168.0.121 ansible_user=admin
+
+
 
 ```
 
@@ -47,14 +50,22 @@
 
 `ssh-copy-id ubuntu@192.168.0.114`
 
+`ssh-copy-id admin@192.168.0.121`
 
-`ansible all -m ping -u ubuntu`
+`ansible all -m ping`
 
 ```
-ubuntu@worker01:~$ ansible all -m ping -u ubuntu
+buntu@worker01:~$ ansible all -m ping 
 /usr/lib/python3/dist-packages/paramiko/transport.py:219: CryptographyDeprecationWarning: Blowfish has been deprecated
   "class": algorithms.Blowfish,
 192.168.0.114 | SUCCESS => {
+    "ansible_facts": {
+        "discovered_interpreter_python": "/usr/bin/python3"
+    },
+    "changed": false,
+    "ping": "pong"
+}
+192.168.0.121 | SUCCESS => {
     "ansible_facts": {
         "discovered_interpreter_python": "/usr/bin/python3"
     },
