@@ -1,3 +1,3 @@
 * Ansible
 * Git
-[GithubAction](https://github.com/mnhmilu/TechWiki/wiki/GithubAction)
+* [GithubAction](https://github.com/mnhmilu/TechWiki/wiki/GithubAction)
