@@ -13,14 +13,14 @@ and
 
 </aside>
 
-### Technology Used:
+ Technology Used:
 
 - Spring Boot MVC
 - Tomcat 9
 - AWS EC2
 - Maven
 
-## Step 1:Configure Workflow/Action for CI
+**Step 1:Configure Workflow/Action for CI** 
 
 ---
 
